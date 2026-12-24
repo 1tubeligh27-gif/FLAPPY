@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber-Flap</title>
+    <link rel="stylesheet" href="flappy.css">
+</head>
+<body>
+
+    <div id="game-wrapper">
+        <div id="M-Page">
+            <div id="top">
+                <button id="G-History">GAME HISTORY</button>
+
+            </div>
+            <div id="GAMEHIS">
+                 <h2 id="GPLAYED">GAMES PLAYED: 0</h2>
+                  <h2 id="MCOIN">MOST COIN EARNED: 0</h2>
+                  <h2 id="Hscore">HIGHEST SCORE: 0</h2>
+                  <button id="HISBACK">BACK</button>
+            </div>
+
+            <div id="M-center">
+                <h1 id="game-logo">CYBER<br><span>FLAP</span></h1>
+                <p id="intro">
+                    THIS IS A SIMPLE CYBERPUNK THEMED FLAPPY BIRD GAME.
+                    IT HAS FALPPY COINS AND A STORE (STORE IS UNDERCONSTRUCTION FOR NOW )
+                </p>
+                <img src="flappy.png" alt="Cyberpunk Bird" id="menu-bird">
+                <p id="Play">TAP TO PLAY</p>
+            </div>
+
+            <div id="bottom">
+                <button id="BUY">STORE</button>
+                <button id="BAG">INVENTORY</button>
+            </div>
+        </div>
+        <div id="store">
+        <h2>STORE</h2>
+         <p id="MONEY">FLAPPYCOIN: 0</p>
+         <p id="Check"></p>
+         <div id="items"></div>
+         <button id="HOME">BACK</button>
+         </div>
+         <div id="baggy">
+            <h2>INVENTORY</h2>
+            <div id="Owned"></div>
+            <button id="HOMIES">BACK</button>
+
+         </div>
+        <div id="CYBERPUNK-GAME">
+            <div id="show">
+                <span id="score">Score: 0</span>
+                <span id="FLAPPYCOIN">FLAPPYCOIN: 0</span>
+            </div>
+
+            <div id="pipe">
+                <div id="coin"><img src="COINE.png" alt="coin"></div>
+            </div>
+            <div id="Path"></div>
+            <div id="flappy">
+                <img src="flappy.png" alt="Cyberpunk Bird">
+            </div>
+        </div>
+    </div>
+    
+    <div id="FINAL">
+        <h1>GAME OVER </h1>
+        <div id="score"></div>
+        <button id="RESTART">RESTART</button>
+        <button id="HOM">GO TO HOME PAGE</button>
+    </div>
+
+    <script src="flappy.js"></script>
+</body>
+</html>
