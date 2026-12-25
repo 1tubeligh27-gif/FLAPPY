@@ -1,0 +1,294 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #050508;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+#game-wrapper {
+  position: relative;
+  width: 400px;
+  height: 600px;
+  overflow: hidden;
+  border: 2px solid #00f5ff;
+}
+
+#CYBERPUNK-GAME {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  color: white;
+  background: #0b0c10 url("bg.webp") repeat-x;
+  background-size: auto 100%;
+  animation: scrollBg 10s linear infinite;
+  --gap-top: 200px;
+  --gap-height: 150px;
+}
+
+#M-Page {
+  position: absolute;
+  inset: 0;
+  z-index: 10;
+  padding: 15px;
+  background: rgba(11, 12, 16, 0.55);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+#top {
+  display: flex;
+  justify-content: flex-start;
+}
+
+#bottom {
+  display: flex;
+  justify-content: space-between;
+}
+
+#M-center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 12px;
+}
+
+#game-logo {
+  font-size: 3rem;
+  line-height: 0.9;
+  color: #f3f0d0;
+  text-shadow: 2px 3px 0 #ff007f;
+}
+
+#game-logo span {
+  color: #00f5ff;
+}
+
+#intro {
+  font-size: 0.75rem;
+  color: #00f5ff;
+  background: rgba(0, 0, 0, 0.7);
+  border: 1px solid #00f5ff;
+  border-radius: 6px;
+  padding: 6px;
+}
+
+#menu-bird {
+  width: 65px;
+  height: 65px;
+  object-fit: contain;
+}
+
+#Play {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #fff;
+  text-shadow: 0 0 8px #00f5ff;
+  cursor: pointer;
+}
+
+#G-History {
+  padding: 8px 14px;
+  background: #0072ff;
+  color: #fff;
+  border: 2px solid #fff;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#BUY,
+#BAG,
+#HOME,
+#HOMIES,
+#RESTART,
+#HOM {
+  padding: 10px;
+  background: #ffaa00;
+  color: #000;
+  border: 2px solid #fff;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* STORE UNDER CONSTRUCTION */
+#store,
+.store-buy {
+  display: none;
+  padding: 10px;
+  background: #1b2240;
+  color: #00f5ff;
+  border: 2px dashed #00f5ff;
+  border-radius: 8px;
+  font-weight: bold;
+  text-align: center;
+  cursor: not-allowed;
+  opacity: 0.8;
+}
+
+#store::before,
+.store-buy::before {
+  content: "🚧 STORE UNDER CONSTRUCTION 🚧";
+  display: block;
+}
+
+#show,
+#Path,
+#flappy,
+#pipe {
+  display: none;
+}
+
+#pipe {
+  position: absolute;
+  width: 60px;
+  height: 600px;
+  left: 400px;
+  top: 0;
+  animation: movePipe 2s linear infinite;
+}
+
+#coin {
+  display: none;
+  position: absolute;
+  width: 30px;
+  height: 30px;
+  left: 15px;
+  z-index: 5;
+}
+
+#coin img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+#pipe::before,
+#pipe::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  background: #1b2240;
+  border: 2px solid #00f5ff;
+}
+
+#pipe::before {
+  top: 0;
+  height: var(--gap-top);
+}
+
+#pipe::after {
+  top: calc(var(--gap-top) + var(--gap-height));
+  bottom: 0;
+}
+
+#Path {
+  position: absolute;
+  top: var(--gap-top);
+  left: 400px;
+  width: 60px;
+  height: var(--gap-height);
+  animation: movePipe 2s linear infinite;
+}
+
+#flappy {
+  position: absolute;
+  top: 200px;
+  left: 80px;
+  width: 60px;
+  height: 60px;
+}
+
+#flappy img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+#inventory,
+#baggy {
+  display: none;
+  position: absolute;
+  inset: 0;
+  z-index: 20;
+  padding: 15px;
+  flex-direction: column;
+  gap: 10px;
+  background: #050508;
+  color: #fff;
+}
+
+@keyframes scrollBg {
+  from { background-position: 0 0; }
+  to { background-position: -1920px 0; }
+}
+
+@keyframes movePipe {
+  from { left: 400px; }
+  to { left: -60px; }
+}
+
+#FINAL {
+  display: none;
+  position: absolute;
+  inset: 0;
+  z-index: 30;
+  background: rgba(5, 5, 8, 0.92);
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  color: #fff;
+  text-align: center;
+}
+
+#FINAL h1 {
+  font-size: 2.5rem;
+  color: #ff007f;
+  text-shadow: 0 0 10px #00f5ff;
+}
+
+#FINAL #score {
+  font-size: 1.3rem;
+  color: #00f5ff;
+}
+
+#GAMEHIS {
+  display: none;
+  position: absolute;
+  inset: 0;
+  z-index: 25;
+  background: #050508;
+  color: #fff;
+  padding: 20px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  text-align: center;
+}
+
+#GAMEHIS h2 {
+  color: #00f5ff;
+  font-size: 1.1rem;
+}
+
+#HISBACK {
+  padding: 10px;
+  background: #ffaa00;
+  color: #000;
+  border: 2px solid #fff;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
