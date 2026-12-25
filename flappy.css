@@ -26,7 +26,7 @@ body {
   width: 100%;
   height: 100%;
   color: white;
-  background: #0b0c10 url("bg.webp") repeat-x;
+  background: #0b0c10 url("bg.jpg") repeat-x;
   background-size: auto 100%;
   animation: scrollBg 10s linear infinite;
   --gap-top: 200px;
@@ -121,7 +121,7 @@ body {
   cursor: pointer;
 }
 
-/* STORE UNDER CONSTRUCTION */
+
 #store,
 .store-buy {
   display: none;
