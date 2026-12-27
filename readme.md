@@ -1,8 +1,6 @@
 Cyber Flap
 Hey! This is my little cyberpunk  themed clone of  Flappy Bird that I built using HTML,CSS AND JS .
 
-DEMO LINK: https://gregarious-kheer-5f17bb.netlify.app/
-
 What is it?
 
 It's basically Flappy Bird, but I wanted to do more than just clone the original, so I added a currency system and a stats screen. I also put Store and Inventory buttons on the main menu... and then realized I hadn't actually figured out what should go in the store yet 😅. So right now it just says "under construction." More on that below.
