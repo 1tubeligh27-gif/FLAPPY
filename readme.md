@@ -1,11 +1,14 @@
 Cyber Flap
-Hey! This is my little cyberpunk  themed Flappy Bird.
+Hey! This is my little cyberpunk  themed clone of  Flappy Bird that I built using HTML,CSS AND JS .
+
 DEMO LINK: https://gregarious-kheer-5f17bb.netlify.app/
 
 What is it?
+
 It's basically Flappy Bird, but I wanted to do more than just clone the original, so I added a currency system and a stats screen. I also put Store and Inventory buttons on the main menu... and then realized I hadn't actually figured out what should go in the store yet 😅. So right now it just says "under construction." More on that below.
 
-What works right now
+What works right now:
+
 The core game – tap, click, or hit space to flap and dodge obstacles.
 
 Flappy Coins – collect them during runs. They're saved as currency.
@@ -16,16 +19,8 @@ Store & Inventory buttons – they're there, they look nice, they currently do n
 
 The vibe – neon text, glitchy title, dark city background, glowing purple bird.
 
-How it's built
-No frameworks, no engine, no build step. Just:
 
-HTML for the structure
 
-CSS for all the neon/cyberpunk styling and layout
-
-JavaScript for the game loop, physics, scoring, coins, and saving your history
-
-It runs entirely in the browser.
 
 Run it yourself
 bash
@@ -36,7 +31,7 @@ Then just open index.html in your browser. Or use Live Server in VS Code if you 
 How to play
 Hit TAP TO PLAY.
 
-Click, tap, or press Space to flap.
+Click, tap.
 
 Don't hit the obstacles.
 
